@@ -1,0 +1,36 @@
+![Logo](assets/logo.png)
+
+<p align="center">
+<a href="https://genlm.github.io/genlm-eval/"><img alt="Docs" src="https://github.com/genlm/genlm-eval/actions/workflows/docs.yml/badge.svg"/></a>
+<a href="https://genlm.github.io/genlm-eval/"><img alt="Tests" src="https://github.com/genlm/genlm-eval/actions/workflows/pytest.yml/badge.svg"/></a>
+<a href="https://codecov.io/github/genlm/genlm-eval" >  <img src="https://codecov.io/github/genlm/genlm-eval/graph/badge.svg?token=3JuGDDv42y"/></a>
+</p>
+
+A flexible framework for evaluating constrained generation models, built for the GenLM ecosystem. This library provides standardized interfaces and benchmarks for assessing model performance across various constrained generation tasks.
+
+## Documentation
+
+- **Getting Started**: Visit our [documentation](https://genlm.github.io/genlm-eval/) for installation and usage guides.
+- **API Reference**: Browse the [API documentation](https://genlm.github.io/genlm-eval/reference/) for detailed information about the library's components.
+- **Cookbook**: Check out our [examples and tutorials](https://genlm.github.io/genlm-eval/cookbook/cookbook) for:
+    * Using built-in domains (Pattern Matching, Text-to-SQL, Molecular Synthesis)
+    * Creating custom evaluation domains
+
+## Components
+
+- **Datasets**: Specifies and iterates over the dataset instances of a constrained generation task.
+- **Evaluators**: Evaluates the model's output.
+- **Model Adapters**: Wraps the model to provide a unified interface for evaluation.
+- **Runners**: Orchestrates the evaluation process with output caching.
+
+## Installation
+
+*Note: This library is still under active development.*
+
+```bash
+git clone https://github.com/genlm/genlm-eval.git
+cd genlm-eval
+pip install -e .
+```
+
+For domain-specific dependencies, refer to the cookbook in the [docs](https://genlm.github.io/genlm-eval/).
